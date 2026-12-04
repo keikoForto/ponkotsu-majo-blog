@@ -112,3 +112,10 @@ article:hover {
     transform: translateY(-3px);
     transition: 0.3s;
 }
+
+.author-box {
+    margin-top: 50px;
+    padding: 20px;
+    background: #f7f5ef;
+    border-radius: 12px;
+}
