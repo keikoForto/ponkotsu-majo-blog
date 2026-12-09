@@ -134,3 +134,18 @@ article:hover {
   color:#2e8b57;
   font-weight:bold;
 }
+.dorothy-point{
+  color:#c46b48;
+  font-weight:bold;
+}
+
+.dorothy-note{
+  background:#fff8e8;
+  padding:2px 6px;
+  border-radius:4px;
+}
+
+.dorothy-warning{
+  color:#c0392b;
+  font-weight:bold;
+}
