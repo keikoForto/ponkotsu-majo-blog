@@ -141,8 +141,11 @@ article:hover {
 
 .dorothy-note{
   background:#fff8e8;
-  padding:2px 6px;
+  padding:8px 12px;
+  border-left:4px solid #c46b48;
   border-radius:4px;
+  margin:12px 0;
+  font-size:0.95em;
 }
 
 .dorothy-warning{
