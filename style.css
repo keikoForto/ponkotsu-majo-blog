@@ -153,26 +153,27 @@ article:hover {
   font-weight:bold;
 }
 
-/* アイキャッチ画像 */
-article img.eyecatch {
-  display: block;
-  width: 80%;
-  max-width: 500px;
-  height: auto;
-  margin: 20px auto;
-  box-sizing: border-box;
+
+/* PC表示 */
+@media screen and (min-width: 769px) {
+
+  article img.eyecatch {
+    width: 53%;
+    max-width: 333px;
+    height: auto;
+    margin: 20px auto;
+    display: block;
+  }
+
+  article figure img {
+    width: 67%;
+    max-width: 400px;
+    height: auto;
+    margin: 0 auto;
+    display: block;
+  }
+
 }
-
-
-/* パソコン表示 */
-article figure img {
-  display: block;
-  width: 80%;
-  max-width: 500px;
-  height: auto;
-  margin: 0 auto;
-}
-
 
 
 /* スマホ表示 */
